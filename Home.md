@@ -3,7 +3,12 @@
 Page Created by: Chuan93, Victorkaxx, Abdo93
 
 # Overview of Game Play
+## About
+![pencil and paper battleship](https://s-media-cache-ak0.pinimg.com/736x/1b/35/6b/1b356b96bff20c2b0821962a081cc55a.jpg)
+![arrow](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-7nLV_1FPVJdrgzgempt-tplBgEVi3fN3xaztq9OKjsBkp2BwRA)
+![board battleship](https://i.ytimg.com/vi/kqlFn36IGnY/mqdefault.jpg)  
 
+Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967.
 
 # Game Screens and Flow
 The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
