@@ -46,7 +46,8 @@ In the game, the player is shown two grids. The top displays the player's ships,
 
 
 The blue smoke represents failed attacked on the opponent. The yellow smoke or tiles shows a successful attach on the opponent.
-
+ The objectives and rules of the game is as follows:
+      The objective of Battleship is to try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board. You try and hit them by calling out the coordinates of one of the squares on the board.
 
 # Assets
  The players need a board and a fleet. The board is 10x10 grid board divided into small squares representing the field where the players will play the game. Each player needs an aircraft carrier, battle ship , a cruiser, 2 destroyers and 2 submarines.
