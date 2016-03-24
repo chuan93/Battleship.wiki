@@ -1,9 +1,8 @@
+![BattleShip](http://www.badgehungry.com/blog/wp-content/uploads/2009/10/battleship_load.png)
 
-# Team and Title Details   
-> The team consist of three members - Chuan93, Victorkaxx, Abdo93. 
+Page created by:Chuan93, Victorkaxx, Abdo93
 
 # Overview of Game Play
-![BattleShip](http://www.badgehungry.com/blog/wp-content/uploads/2009/10/battleship_load.png)
 
 # Game Screens and Flow
 The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
