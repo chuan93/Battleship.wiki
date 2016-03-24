@@ -21,8 +21,13 @@ The game starts at a splash screen which transitions into the main menu. The pla
 
 4. Exit - Exits the program
 
+The flow of the screens are as shown in the following diagram
+![Flow chart of the screen states and transitions](/img/GameFlow.jpg)
+
 # User Interface
 
+The user interface is designed to be as non-intrusive as possible while providing adequate information to the user. 
+In the game, the player is shown two grids. The top displays the player's ships, which the player places at the start of the game. The bottom display the firing gird, where the player marks points on the grid to determine the location of the enemy ship and to destroy them. The side of the interface will contain a clock, which keeps track of the gameplay time, a list of ships remaining for each player and a prompt indicating whose turn it is and the time remaining. A collapsible menu allow the player to navigate to other screens, as well as to forfeit the game should player feel that he is in an unwinnable situation.
 
 # Game Play
  The players start by arranging there fleet on the board. Each ship can be arranged horizontally or vertically.
