@@ -1,6 +1,6 @@
 
 # Team and Title Details   
-> Testing
+> Testing   
 Testing
 
 # Overview of Game Play
