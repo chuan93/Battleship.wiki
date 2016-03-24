@@ -6,6 +6,11 @@
 ![BattleShip](http://www.badgehungry.com/blog/wp-content/uploads/2009/10/battleship_load.png)
 
 # Game Screens and Flow
+The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
+1. New game - Starts a new game vs the AI
+2. How to play - A screen that explains how the game is played, as well as providing basic strategy and tips
+3. Options - Allows users to change the appearance of the game, as well as to manually optimize the game's performance
+4. Exit - Exits the program
 
 # User Interface
 
