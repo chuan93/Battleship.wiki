@@ -4,7 +4,7 @@ Page Created by: Chuan93, Victorkaxx, Abdo93
 
 # Overview of Game Play
 ## About
-![pencil and paper battleship](https://s-media-cache-ak0.pinimg.com/736x/1b/35/6b/1b356b96bff20c2b0821962a081cc55a.jpg)
+![pencil and paper battleship](http://sewing.craftgossip.com/files/2011/03/026.jpg)
 ![arrow](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-7nLV_1FPVJdrgzgempt-tplBgEVi3fN3xaztq9OKjsBkp2BwRA)
 ![board battleship](https://i.ytimg.com/vi/kqlFn36IGnY/mqdefault.jpg)  
 
