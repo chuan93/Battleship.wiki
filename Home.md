@@ -8,7 +8,15 @@ Page Created by: Chuan93, Victorkaxx, Abdo93
 ![arrow](http://www.mediaxfr.co.uk/_images/rightarrow.png)
 ![board battleship](https://i.ytimg.com/vi/kqlFn36IGnY/mqdefault.jpg)  
 
-Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967.
+Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967.  
+
+## Target Platform
+### Pencil and Paper
+![p and p]( http://www.papg.com/images/battleships2.gif)
+### Board
+![board]( https://i.warosu.org/data/sci/img/0077/58/1451762336527.jpg)
+### Video Game
+![video game]( http://cdn.wegotthiscovered.com/wp-content/uploads/battleship-e1337105847119.jpg)
 
 # Game Screens and Flow
 The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
