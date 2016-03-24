@@ -37,8 +37,11 @@ In the game, the player is shown two grids. The top displays the player's ships,
 ![Battleship](http://a1.mzstatic.com/us/r30/Purple1/v4/59/ab/cc/59abcc52-a0a3-2004-ade0-c85761b46920/screen480x480.jpeg)
 
 
+The blue smoke represents failed attacked on the opponent. The yellow smoke or tiles shows a successful attach on the opponent.
+
+
 # Assets
- The players need a board and a fleet. The board is 10x10 grid board divided into small squares representing the field where the players will play the game. Each player needs an aircraft carrie, battle ship , a cruiser, 2 destroyers and 2 submarines.
+ The players need a board and a fleet. The board is 10x10 grid board divided into small squares representing the field where the players will play the game. Each player needs an aircraft carrier, battle ship , a cruiser, 2 destroyers and 2 submarines.
 
 Aircraft carrier will take up 5 squares each.
 Battle ship will take up 4 squares each.
