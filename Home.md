@@ -11,5 +11,6 @@
 
 
 # Game Play
-
+ The players start by arranging there fleet on the board. Each ship can be arranged horizontally or vertically.
+  When the game starts, players take turn in making shots at each other by calling the position of the opponent's ship. If it hits, then its one point for the player, if it didnt hit, then it will be recorded as a miss.The player that hits that last ship must announce "You sanl my ship" and decalres defeat against the other player.
 # Assets
