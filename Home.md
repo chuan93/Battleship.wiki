@@ -5,7 +5,7 @@ Page Created by: Chuan93, Victorkaxx, Abdo93
 # Overview of Game Play
 ## About
 ![pencil and paper battleship](http://sewing.craftgossip.com/files/2011/03/026.jpg)
-![arrow](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDZvNEYLC8BKjEaTOXSPhCyYwiuGsWM1KhfsdSGVJ5i69DPJfCw)
+![arrow](http://www.mediaxfr.co.uk/_images/rightarrow.png)
 ![board battleship](https://i.ytimg.com/vi/kqlFn36IGnY/mqdefault.jpg)  
 
 Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967.
