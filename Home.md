@@ -30,7 +30,7 @@ The game starts at a splash screen which transitions into the main menu. The pla
 4. Exit - Exits the program
 
 The flow of the screens are as shown in the following diagram
-![Flow chart of the screen states and transitions](/img/GameFlow.jpg)
+![Flow chart of the screen states and transitions](/img/GameFlow.png)
 
 # User Interface
 
