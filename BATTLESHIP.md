@@ -8,7 +8,7 @@ Page Created by: Chuan93, Victorkaxx, Abdo93
 ![arrow](http://www.mediaxfr.co.uk/_images/rightarrow.png)
 ![board battleship](https://i.ytimg.com/vi/kqlFn36IGnY/mqdefault.jpg)  
 
-Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967.  
+Battleship is a two player guessing game which appear during World War 1. At first, this game is well known as a pencil and paper game. With the improvement of technology and the popularity of game, Milton Bradley Company has released Battleship as a board game in year 1967. On year 2012, Activision - An American video game publisher has modified the game and turn it into a video game which is the most popular game platform in the 21st century. 
 
 ## Target Platform
 ### Pencil and Paper
@@ -17,6 +17,12 @@ Battleship is a two player guessing game which appear during World War 1. At fir
 ![board]( https://i.warosu.org/data/sci/img/0077/58/1451762336527.jpg)
 ### Video Game
 ![video game]( http://cdn.wegotthiscovered.com/wp-content/uploads/battleship-e1337105847119.jpg)
+
+## Visual Style
+For pencil and paper, each column in the paper and the sign of "hit" or "miss" must be drawn clearly. The board game needed a very clear instruction for the player and the color of the pin shows "hit" and "miss" must be clearly different. For video game, the graphic for the game is good to make sure the game be more excited and the motion for attack is clearly shows that the canon from the battleship is attacking opponent's battleship.
+
+## Audio Style
+There will be no audio for pencil and paper as well as the board platform. For video game, there is a background music and sound effect when the battleship is attacking, when the canon hits opponent's battleship as well as when the canon miss the hit.
 
 # Game Screens and Flow
 The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
