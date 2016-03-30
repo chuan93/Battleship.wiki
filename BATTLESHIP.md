@@ -19,10 +19,10 @@ Battleship is a two player guessing game which appear during World War 1. At fir
 ![video game]( http://cdn.wegotthiscovered.com/wp-content/uploads/battleship-e1337105847119.jpg)
 
 ## Visual Style
-For pencil and paper, each column in the paper and the sign of "hit" or "miss" must be drawn clearly. The board game needed a very clear instruction for the player and the color of the pin shows "hit" and "miss" must be clearly different. For video game, the graphic for the game is good to make sure the game be more excited and the motion for attack is clearly shows that the canon from the battleship is attacking opponent's battleship.
+For pencil and paper, each column in the paper and the sign of "hit" or "miss" must be drawn clearly. The board game needs  clear instructions for the player and the colour of the pin showing "hit" and "miss" must be visually different. For the video game, the graphic for the game should be good to ensure that the game is more exciting and the motion for attack clearly shows that the cannon from the battleship is attacking the opponent's battleship.
 
 ## Audio Style
-There will be no audio for pencil and paper as well as the board platform. For video game, there is a background music and sound effect when the battleship is attacking, when the canon hits opponent's battleship as well as when the canon miss the hit.
+There will be no audio for pencil and paper as well as the board platform. For the video game, there is background music and sound effects when the battleship is attacking, when the cannon hits the opponent's battleship as well as when the cannon misses.
 
 # Game Screens and Flow
 The game starts at a splash screen which transitions into the main menu. The player is given 4 menu options:
